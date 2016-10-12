@@ -44,30 +44,30 @@
 
 ***
 
-## USER
+## User
  - Display name
  - Accountname/ e-mail
  - Password
  - Joining date
  - Optional profile info
 
-## SUBFORUM
+## Subforum
  - List of moderators
  - List of subforums
  - List of topics
  - Time when created
 
-## TOPIC
+## Topic
  - Title
  - Time when created
  - List of messages
 
-## MESSAGE
+## Message
  - Contain
  - Owner
  - Time when created
 
-## TECHNOLOGIES
+## Technologies
  - AJAX
  - CSS
  - HTML
