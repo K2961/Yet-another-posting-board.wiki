@@ -32,12 +32,13 @@
 - Users has rights, like adding, editing, deleting and seeing messages
 
 ## UserRights:
-  ### Moderator:
-      - All rights in subforums
-  ### User:
-      - Rights to add and edit own messages
-  ### Guest:
-      - Right to watch/ browse subforums
+
+### Moderator:
+ - All rights in subforums
+### User:
+ - Rights to add and edit own messages
+### Guest:
+ - Right to watch/ browse subforums
 
 ***
 
