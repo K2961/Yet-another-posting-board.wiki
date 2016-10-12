@@ -33,11 +33,13 @@
 
 ## UserRights:
 
-## Moderator:
+**Moderator:**
 - All rights in subforums
-## User:
+
+**User:**
 - Rights to add and edit own messages
-## Guest:
+
+**Guest:**
 - Right to watch/ browse subforums
 
 ***
