@@ -3,11 +3,11 @@
 * Viestien lähettäminen selaimesta |ok
 * Viestien muokkaaminen ja poisto |ok
 * Sisäänkirjautuminen ja rekisteröinti |ok
-* Siirtyminen aiheiden välillä
-* Siirtyminen alifoorumien välillä
+* Siirtyminen aiheiden välillä |ok
 * Oikeuksien hallinta
 * Etusivu
 * Alustava ulkonäkö
+* Siirtyminen alifoorumien välillä
 * Statistiikka
 * Ulkonäön viimeistely
 
