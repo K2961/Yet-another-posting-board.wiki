@@ -4,7 +4,7 @@
 * Viestien muokkaaminen ja poisto |ok
 * Sisäänkirjautuminen ja rekisteröinti |ok
 * Siirtyminen aiheiden välillä |ok
-* Alustava ulkonäkö |ok
+* Alustava ulkonäkö
 * Oikeuksien hallinta
 * Etusivu 
 * Siirtyminen alifoorumien välillä
