@@ -5,7 +5,7 @@
 * Sisäänkirjautuminen ja rekisteröinti |ok
 * Siirtyminen aiheiden välillä |ok
 * Alustava ulkonäkö |ok
-* Oikeuksien hallinta
+* Oikeuksien hallinta |ok
 * Etusivu
 * Siirtyminen alifoorumien välillä
 * Statistiikka
